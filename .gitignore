@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Keep user-generated dossier caches local; ship only the pre-seeded starter dossier
+data/cache/*.json
+!data/cache/stoning.json

@@ -1,0 +1,318 @@
+{
+  "query": "stoning",
+  "cohesive_explanation": "Across Scripture, stoning is never codified as spontaneous mob vengeance; it is instituted in the Torah as a tightly ordered legal chain of custody moving from divine decree and diligent judicial inquiry to two or three corroborating witnesses, who must physically initiate the sentence outside the camp before the congregation acts. Once that baseline protocol is established in Leviticus 24 and Deuteronomy 17—and refined with specific evidentiary parity rules in Deuteronomy 22—subsequent historical and New Testament episodes operate as forensic compliance audits. Hadoram (2 Chronicles 10:18) and Stephen (Acts 6–7) document non-statutory deviations where political revolt or suborned witnesses hijack the form while breaking the governing order, whereas John 8 presents a rigged test missing both the required male co-defendant and qualified witnesses—a prosecution that collapses the moment Jesus enforces Deuteronomy 17:7 to the letter.",
+  "master_protocol_summary": [
+    "Mandatory detention & judicial inquiry: No capital sentence proceeds until the case is held in ward, investigated diligently, and confirmed certain (Lev 24:12; Deut 17:4).",
+    "Minimum evidentiary threshold: Two or three corroborating eyewitnesses are required; testimony from a single witness is strictly barred (Deut 17:6).",
+    "Witness-first accountability: Those who heard or witnessed the offense must lay hands on the accused and cast the first stone before the people act (Lev 24:14; Deut 17:7).",
+    "Statutory venue & equal scope: Execution takes place outside the camp or at the city gate, applying identically to native-born Israelite and stranger (Lev 24:14, 16; Deut 17:5).",
+    "Indivisible party liability (adultery variant): Capital charges for adultery require bringing forward both the man and the woman together (Deut 22:22–24)."
+  ],
+  "arc_stages": {
+    "setup_growth": "Leviticus 24 establishes custody, divine determination, witness hand-laying, and equal jurisdiction for native and stranger; Deuteronomy 17 formalizes diligent inquiry, the 2–3 witness floor, and witness-first execution; Deuteronomy 22 adds the dual-party requirement for adultery.",
+    "tension_audit": "Later accounts test and breach the protocol: Israel stones tribute officer Hadoram in political rebellion without charge (2 Chr 10:18); scribes in John 8 bring only the woman despite claiming capture 'in the very act'; and Stephen's accusers pair suborned false witnesses with a rushed mob execution outside the city (Acts 6–7).",
+    "resolution_shift": "In John 8:7–11, Jesus neither relaxes nor contradicts the Mosaic statute—he invokes the witness-first qualification of Deuteronomy 17:7. Once every accuser departs, zero lawful witnesses remain, producing a legally valid non-condemnation alongside the command to sin no more."
+  },
+  "entries": [
+    {
+      "id": "blasphemy-camp-protocol",
+      "title": "Custody, divine decree, and camp boundary",
+      "subtitle": "The LORD · Moses · those who heard · all the congregation",
+      "category": "MASTER_PROTOCOL",
+      "verses": [
+        {
+          "reference": "Leviticus 24:12",
+          "text": "And they put him in ward, that the mind of the Lord might be shewed them."
+        },
+        {
+          "reference": "Leviticus 24:14",
+          "text": "Bring forth him that hath cursed without the camp; and let all that heard him lay their hands upon his head, and let all the congregation stone him."
+        },
+        {
+          "reference": "Leviticus 24:23",
+          "text": "And Moses spake to the children of Israel, that they should bring forth him that had cursed out of the camp, and stone him with stones. And the children of Israel did as the Lord commanded Moses."
+        }
+      ],
+      "observation": "Establishes the foundational sequence for a capital case: the accused is first detained in custody awaiting explicit judgment from the LORD, then escorted outside the camp boundary. Every earwitness must publicly lay hands upon the accused's head before the congregation executes the sentence.",
+      "rules_checked": [
+        "Pre-trial detention in ward",
+        "Explicit divine/judicial determination",
+        "Venue strictly outside the camp",
+        "Witnesses physically identify the accused first"
+      ],
+      "inference": "This inaugural case prevents summary crowd execution. Even after an unambiguous offense, the people pause, detain the suspect, await authoritative decree, and bind the witnesses personally to the verdict before a single stone is lifted."
+    },
+    {
+      "id": "order-of-judgment",
+      "title": "The order of judgment",
+      "subtitle": "The LORD · the judges · the witnesses · the people",
+      "category": "MASTER_PROTOCOL",
+      "verses": [
+        {
+          "reference": "Deuteronomy 17:4–5",
+          "text": "[4] And it be told thee, and thou hast heard of it, and enquired diligently, and, behold, it be true, and the thing certain, that such abomination is wrought in Israel: [5] Then shalt thou bring forth that man or that woman, which have committed that wicked thing, unto thy gates, even that man or that woman, and shalt stone them with stones, till they die."
+        },
+        {
+          "reference": "Deuteronomy 17:6–7",
+          "text": "[6] At the mouth of two witnesses, or three witnesses, shall he that is worthy of death be put to death; but at the mouth of one witness he shall not be put to death. [7] The hands of the witnesses shall be first upon him to put him to death, and afterward the hands of all the people. So thou shalt put the evil away from among you."
+        }
+      ],
+      "observation": "Codifies four non-negotiable procedural gates: diligent factual inquiry confirming certainty, public venue at the city gates, a strict minimum of two or three witnesses (explicitly disqualifying single-witness conviction), and mandatory witness-first execution before the community participates.",
+      "rules_checked": [
+        "Diligent inquiry & verified certainty",
+        "Requires 2–3 witnesses (1 barred)",
+        "Witnesses must cast the first stone",
+        "People act strictly after witnesses"
+      ],
+      "inference": "Deuteronomy 17 turns the Leviticus 24 precedent into standing constitutional law. Placing the first stone in the witnesses' own hands serves as the ultimate anti-perjury mechanism—the exact clause Jesus later triggers in John 8:7."
+    },
+    {
+      "id": "equal-jurisdiction-variant",
+      "title": "Equal statutory reach for native and stranger",
+      "subtitle": "Children of Israel · the stranger · the native-born",
+      "category": "STATUTE_VARIANT",
+      "verses": [
+        {
+          "reference": "Leviticus 24:15–16",
+          "text": "[15] And thou shalt speak unto the children of Israel, saying, Whosoever curseth his God shall bear his sin. [16] And he that blasphemeth the name of the Lord, he shall surely be put to death, and all the congregation shall certainly stone him: as well the stranger, as he that is born in the land, when he blasphemeth the name of the Lord, shall be put to death."
+        }
+      ],
+      "observation": "Expands the blasphemy ruling from a single incident into universal territorial jurisdiction: the statute applies identically whether the offender is a resident foreigner ('stranger') or native-born Israelite.",
+      "rules_checked": [
+        "No citizenship exemption",
+        "Uniform standard across native and stranger",
+        "Distinguishes general sin-bearing from capital blasphemy"
+      ],
+      "inference": "Clarifies that Mosaic capital statutes are governed by jurisdictional law rather than ethnic privilege—a symmetry that highlights the glaring asymmetry whenever later accusers prosecute selectively."
+    },
+    {
+      "id": "adultery-dual-party-variant",
+      "title": "Dual-party requirement in adultery cases",
+      "subtitle": "Married or betrothed woman · male co-defendant · city gate",
+      "category": "STATUTE_VARIANT",
+      "verses": [
+        {
+          "reference": "Deuteronomy 22:22",
+          "text": "If a man be found lying with a woman married to an husband, then they shall both of them die, both the man that lay with the woman, and the woman: so shalt thou put away evil from Israel."
+        },
+        {
+          "reference": "Deuteronomy 22:23–24",
+          "text": "[23] If a damsel that is a virgin be betrothed unto an husband, and a man find her in the city, and lie with her; [24] Then ye shall bring them both out unto the gate of that city, and ye shall stone them with stones that they die; the damsel, because she cried not, being in the city; and the man, because he hath humbled his neighbour’s wife: so thou shalt put away evil from among you."
+        }
+      ],
+      "observation": "Specifies that adultery cases carry indivisible joint liability: when caught, both the man and the woman must be brought out together to the city gate and judged under the same sentence.",
+      "rules_checked": [
+        "Both parties required simultaneously",
+        "Venue specified at the city gate",
+        "No single-party selective prosecution"
+      ],
+      "inference": "Establishes a bright-line evidentiary test for adultery prosecutions. If accusers claim direct eyewitness capture 'in the very act' yet produce only one party, the omission itself is proof of procedural bad faith."
+    },
+    {
+      "id": "hadoram-political-revolt",
+      "title": "Political stoning of Hadoram without trial",
+      "subtitle": "King Rehoboam · Hadoram (tribute officer) · rebellious Israel",
+      "category": "NON_STATUTORY_DEVIATION",
+      "verses": [
+        {
+          "reference": "2 Chronicles 10:18",
+          "text": "Then king Rehoboam sent Hadoram that was over the tribute; and the children of Israel stoned him with stones, that he died. But king Rehoboam made speed to get him up to his chariot, to flee to Jerusalem."
+        }
+      ],
+      "observation": "During the northern tribes' secession from Rehoboam, Israelites stone the royal tax official Hadoram to death immediately upon his arrival, with no statutory offense cited, no judges consulted, and no witnesses convened.",
+      "rules_checked": [
+        "No capital statute violated",
+        "Zero judicial inquiry or custody",
+        "No witnesses or lawful verdict",
+        "Political mob violence using legal form"
+      ],
+      "inference": "Marks the first clean historical breakdown of the Torah protocol: the physical instrument of covenant justice ('stoned him with stones') is repurposed as an instrument of political assassination when lawful order fractures."
+    },
+    {
+      "id": "charge-in-john-8",
+      "title": "The charge in John 8",
+      "subtitle": "Scribes & Pharisees · accused woman · absent co-defendant · Jesus",
+      "category": "CASE_TEST_SUBVERSION",
+      "verses": [
+        {
+          "reference": "John 8:3–6",
+          "text": "[3] And the scribes and Pharisees brought unto him a woman taken in adultery; and when they had set her in the midst, [4] They say unto him, Master, this woman was taken in adultery, in the very act. [5] Now Moses in the law commanded us, that such should be stoned: but what sayest thou? [6] This they said, tempting him, that they might have to accuse him. But Jesus stooped down, and with his finger wrote on the ground, as though he heard them not."
+        },
+        {
+          "reference": "John 8:7",
+          "text": "So when they continued asking him, he lifted up himself, and said unto them, He that is without sin among you, let him first cast a stone at her."
+        },
+        {
+          "reference": "John 8:9",
+          "text": "And they which heard it, being convicted by their own conscience, went out one by one, beginning at the eldest, even unto the last: and Jesus was left alone, and the woman standing in the midst."
+        }
+      ],
+      "observation": "Scribes and Pharisees invoke Moses to demand stoning for a woman allegedly caught 'in the very act' of adultery, yet present only the woman inside the temple precincts with the explicit motive of entrapping Jesus. Jesus refuses summary approval and places the burden of the first stone directly on an untainted witness; every accuser withdraws from eldest to last.",
+      "rules_checked": [
+        "Missing co-defendant (violates Deut 22:22–24)",
+        "Entrapment motive rather than diligent inquiry (Deut 17:4)",
+        "First-stone witness clause invoked (Deut 17:7)",
+        "Accusers self-disqualify in order of seniority"
+      ],
+      "inference": "This is a textbook forensic stress test. Catching someone 'in the very act' guarantees the man was present at capture, proving selective prosecution. Rather than repealing Moses, Jesus weaponizes Deuteronomy 17:7—forcing would-be executioners to assume first-stone accountability—which dismantles the rigged trial from the inside."
+    },
+    {
+      "id": "stephen-false-witnesses",
+      "title": "Suborned witnesses and rushed stoning of Stephen",
+      "subtitle": "False witnesses · Sanhedrin crowd · Saul · Stephen",
+      "category": "NON_STATUTORY_DEVIATION",
+      "verses": [
+        {
+          "reference": "Acts 6:13",
+          "text": "And set up false witnesses, which said, This man ceaseth not to speak blasphemous words against this holy place, and the law:"
+        },
+        {
+          "reference": "Acts 7:57–58",
+          "text": "[57] Then they cried out with a loud voice, and stopped their ears, and ran upon him with one accord, [58] And cast him out of the city, and stoned him: and the witnesses laid down their clothes at a young man’s feet, whose name was Saul."
+        },
+        {
+          "reference": "Acts 7:59–60",
+          "text": "[59] And they stoned Stephen, calling upon God, and saying, Lord Jesus, receive my spirit. [60] And he kneeled down, and cried with a loud voice, Lord, lay not this sin to their charge. And when he had said this, he fell asleep."
+        }
+      ],
+      "observation": "Stephen's prosecution mimics outward Leviticus 24 / Deuteronomy 17 staging—charging blasphemy, casting him outside the city, and having the witnesses step forward to initiate execution (laying garments at Saul's feet)—yet rests on deliberately suborned false witnesses and a crowd that plugs its ears and rushes him without a formal verdict.",
+      "rules_checked": [
+        "Perjured witnesses (corrupts Deut 17:6)",
+        "Refusal to hear defense (violates Deut 17:4 inquiry)",
+        "Cosmetic compliance: outside city & witness-first staging",
+        "Victim petitions for non-imputation of bloodguilt"
+      ],
+      "inference": "Stephen's execution is the mirror inverse of Leviticus 24: the outer choreography (blasphemy charge, outside the city, witnesses acting first) is preserved as legal theater while every substantive safeguard—truthful testimony and diligent inquiry—is inverted."
+    },
+    {
+      "id": "john-8-statutory-dismissal",
+      "title": "Evidentiary collapse and lawful dismissal",
+      "subtitle": "Jesus · the accused woman · zero remaining witnesses",
+      "category": "CONVERGENCE_RESOLUTION",
+      "verses": [
+        {
+          "reference": "John 8:10–11",
+          "text": "[10] When Jesus had lifted up himself, and saw none but the woman, he said unto her, Woman, where are those thine accusers? hath no man condemned thee? [11] She said, No man, Lord. And Jesus said unto her, Neither do I condemn thee: go, and sin no more."
+        }
+      ],
+      "observation": "After every accuser departs, Jesus formally asks on the record whether any accuser remains to condemn her. Confirming 'No man,' he declines to pass capital sentence while still naming the underlying moral violation ('sin no more').",
+      "rules_checked": [
+        "Zero witnesses present (Deut 17:6 bars sentence)",
+        "Formal on-record confirmation of absent accusers",
+        "Lawful dismissal without nullifying moral standard"
+      ],
+      "inference": "The legal arc resolves without contradiction: under Deuteronomy 17:6, zero witnesses legally prohibits condemnation. Jesus simultaneously satisfies Torah jurisprudence, exposes counterfeit zealotry, and redirects judgment toward repentance."
+    }
+  ],
+  "character_and_lineage_notes": [
+    {
+      "character": "Shelomith's son (unnamed half-Israelite, tribe of Dan)",
+      "name_meaning": "Shelomith ('peaceful / completeness') · daughter of Dibri ('my word') · tribe of Dan ('judge')",
+      "generational_consequence": "Born to an Israelite mother and Egyptian father, his blasphemy inside the camp tests whether mixed lineage sits outside Mosaic law—producing the permanent statutory precedent that native-born and resident stranger stand under identical capital jurisdiction.",
+      "references": [
+        "Leviticus 24:10–11",
+        "Leviticus 24:16"
+      ]
+    },
+    {
+      "character": "Achan, son of Zerah",
+      "name_meaning": "Achan / Achor ('trouble' — explicitly invoked by Joshua: 'Why hast thou troubled us? the Lord shall trouble thee this day')",
+      "generational_consequence": "His hidden theft of devoted Canaanite spoils triggers household-wide liability: Achan, his sons, his daughters, livestock, and tent are all brought to the Valley of Achor and stoned together, cutting off his lineage inside Israel.",
+      "references": [
+        "Joshua 7:24–25"
+      ]
+    },
+    {
+      "character": "Rehoboam & Hadoram (Adoram)",
+      "name_meaning": "Rehoboam ('he who enlarges the people') · Hadoram/Adoram ('my lord is exalted')",
+      "generational_consequence": "Solomon's oppressive labor yoke falls directly on his son Rehoboam's generation: refusing relief fractures David's united kingdom, gets his royal tribute officer stoned in revolt, and leaves Rehoboam fleeing in his chariot to Jerusalem.",
+      "references": [
+        "1 Kings 12:14",
+        "1 Kings 12:18",
+        "2 Chronicles 10:18"
+      ]
+    },
+    {
+      "character": "Saul of Tarsus (later Paul)",
+      "name_meaning": "Saul ('asked for') · Paul ('small / humble')",
+      "generational_consequence": "Appears first as the legal custodian guarding the false witnesses' cloaks at Stephen's stoning outside Jerusalem, then experiences an exact biographical reversal at Lystra—where he himself is stoned and dragged out of the city left for dead.",
+      "references": [
+        "Acts 7:58",
+        "Acts 14:19"
+      ]
+    }
+  ],
+  "narrative_relations": [
+    {
+      "relation_type": "CONTINUATION",
+      "from_reference": "Deuteronomy 17:6–7",
+      "from_label": "Two-witness floor & witness-first stone",
+      "to_reference": "John 8:7",
+      "to_label": "Jesus invokes the first-stone qualification",
+      "explanation": "Jesus does not override the Mosaic statute; he activates Deuteronomy 17:7 verbatim, turning witness-first accountability into an immediate integrity check that dissolves the charge."
+    },
+    {
+      "relation_type": "FOIL",
+      "from_reference": "Deuteronomy 22:22",
+      "from_label": "Both adulterer and adulteress required together",
+      "to_reference": "John 8:3–6",
+      "to_label": "Only the woman presented despite capture 'in the very act'",
+      "explanation": "A textbook structural foil: the Deuteronomy 22 parity clause makes the missing man in John 8 undeniable proof that the temple prosecution is selective entrapment rather than lawful compliance."
+    },
+    {
+      "relation_type": "FOIL",
+      "from_reference": "Leviticus 24:14",
+      "from_label": "Orderly blasphemy verdict & camp-boundary stoning",
+      "to_reference": "Acts 7:57–58",
+      "to_label": "Suborned witnesses & rushed stoning of Stephen",
+      "explanation": "Acts 7 mirrors Leviticus 24's outward choreography (blasphemy charge, outside the city, witnesses stepping forward first) while inverting every substantive safeguard through perjured testimony and closed ears."
+    },
+    {
+      "relation_type": "PARALLEL",
+      "from_reference": "Acts 7:58",
+      "from_label": "Stephen cast out of the city and stoned under Saul's watch",
+      "to_reference": "Acts 14:19",
+      "to_label": "Paul stoned at Lystra and dragged out of the city",
+      "explanation": "A deliberate narrative mirror inside Acts: the young man who guarded the cloaks of Stephen's stoners later endures the identical mob stoning and expulsion outside a city gate."
+    }
+  ],
+  "bingo_matrix_links": [
+    {
+      "ot_object": "Execution 'without the camp'",
+      "ot_reference": "Leviticus 24:14",
+      "nt_fulfillment": "Jesus suffered 'without the gate'",
+      "nt_reference": "Hebrews 13:12–13",
+      "mechanism": "The Torah's spatial exclusion zone where capital guilt is carried outside the covenant camp maps directly onto Christ's crucifixion outside Jerusalem's gate to sanctify the people with his own blood."
+    },
+    {
+      "ot_object": "Stones of judgment & rejected builder's stone",
+      "ot_reference": "Psalms 118:22",
+      "nt_fulfillment": "Christ as rejected Cornerstone & Living Stone",
+      "nt_reference": "1 Peter 2:4–8",
+      "mechanism": "Where human assemblies weaponize stones to expel or stumble over the stone they refuse, the New Testament re-centers the stone motif on Christ himself—disallowed by men yet chosen as chief cornerstone."
+    },
+    {
+      "ot_object": "First-stone witness burden",
+      "ot_reference": "Deuteronomy 17:7",
+      "nt_fulfillment": "Sinless Judge issuing lawful non-condemnation",
+      "nt_reference": "John 8:10–11",
+      "mechanism": "The Torah clause binding the execution's first stone to an untainted eyewitness converges on the sole sinless actor in the courtyard—who alone qualifies under the statute yet withholds the stone once zero accusers remain."
+    }
+  ],
+  "meta": {
+    "slug": "stoning",
+    "model": "seed-curated-kjv",
+    "generated_at": "2026-12-10T20:30:00.000Z",
+    "candidate_count": 55,
+    "verified_verses": 26,
+    "dropped_unverified_refs": [],
+    "retrieval_terms": [
+      "stoning",
+      "stone",
+      "stoned",
+      "stones",
+      "stonest"
+    ],
+    "is_seed": true
+  }
+}
